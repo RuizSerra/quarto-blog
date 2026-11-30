@@ -55,19 +55,12 @@
 # The empowerment-chess app lives in its own repo (RuizSerra/empowerment-chess) and
 # is published on GitHub Pages. Status 200 makes Netlify fetch it from there and
 # serve it here, so the address stays on jaime.rs and pushing to that repo updates both.
+# This rule also catches the bare /projects/empowerment-chess; the app's index.html
+# then adds the trailing slash itself (a redirect rule for that would loop on Netlify).
 [[redirects]]
   from = "/projects/empowerment-chess/*"
   to = "https://ruizserra.github.io/empowerment-chess/:splat"
   status = 200
-  force = true
-
-# The splat does not match the bare path, and Netlify matches rules with or without
-# a trailing slash, so a rule that only adds the slash would loop. Send the bare path
-# to the page itself instead, so the app's relative links resolve.
-[[redirects]]
-  from = "/projects/empowerment-chess"
-  to = "/projects/empowerment-chess/index.html"
-  status = 301
   force = true
 
 # Keep documents/ out of search engine indexes.
