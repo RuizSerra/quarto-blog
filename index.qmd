@@ -353,7 +353,7 @@ Sweeney P, **Ruiz-Serra J**, Harré MS. Decision, Inference, and Information: Fo
     <tbody>
       <tr>
         <td>Jun 2026<br>Sep 2026</td>
-        <td><strong>Research Fellow</strong>, <em>AI Safety, Complex Systems</em><br>[PIBBSS](https://princint.ai/programs/fellowship/), [Principles of Intelligence](https://princint.ai) ([Cooperative AI Foundation](https://www.cooperativeai.com/) track)</td>
+        <td><strong>Research Fellow</strong>, <em>AI Safety, Complex Systems</em><br>[PIBBSS Fellowship](https://notes.jaime.rs/pibbss-2026) (Principles of Intelligence)</td>
         <td>London, UK</td>
       </tr>
       <tr>
